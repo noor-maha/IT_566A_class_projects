@@ -1,0 +1,3 @@
+{"app_name": "Expense Tracker", "version": "1.0"}
+{"date": "2026-12-09", "category": "CLOTHING", "amount": 35.99}
+{"date": "2026-12-09", "category": "SKINCARE", "amount": 40.5}

@@ -1,0 +1,19 @@
+# YAML Configuration Sample File for Expenses App
+
+meta:
+  app_name: Expenses
+  developer: Maha Noor
+  version: 1.0b
+db:
+  connection:
+    host: localhost
+    port: 8889
+    database: database_name
+    user: user_name
+    password: password
+  pool:
+    pool_name: expenses_db_pool
+    pool_size: 5
+    pool_reset_session: True
+    connection_timeout: 5  # Seconds
+    autocommit: False

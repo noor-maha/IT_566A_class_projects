@@ -1,0 +1,6 @@
+#Ignore these files
+.venv
+Pipfile.lock
+config/app_config.yaml
+__pycache__/
+.DS_Store
